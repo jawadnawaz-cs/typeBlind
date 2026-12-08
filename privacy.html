@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — TypeBlind (com.jns.typeblind)</title>
+  <meta name="description" content="Privacy Policy for the TypeBlind Android touch-typing keyboard and companion app.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="logo.png" alt="TypeBlind logo">
+        <span>TypeBlind</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#download">Download</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:aa7594425@gmail.com">Contact</a>
+      </nav>
+      <a class="nav-cta" href="downloads/TypeBlind-v1.0.0.apk" download="TypeBlind-v1.0.0.apk">Download v1.0.0</a>
+    </div>
+  </header>
+
+  <main class="container prose-wrap">
+    <article class="prose-card">
+      <div>
+        <span class="status-pill gold" style="margin-bottom:10px;">Effective Date: December 8, 2026</span>
+        <h1>Privacy Policy</h1>
+        <p style="margin-top:8px;">
+          This Privacy Policy explains how <strong>TypeBlind</strong> (Android package ID <code>com.jns.typeblind</code>), developed by <strong>Jawad Nawaz Saand</strong>, handles information when you use the TypeBlind system keyboard and companion app.
+        </p>
+      </div>
+
+      <h2>1. Offline System Keyboard &amp; Zero Keystroke Logging</h2>
+      <ul>
+        <li><strong>No Keystroke Recording:</strong> TypeBlind does not record, store, transmit, or sell the words, sentences, messages, emails, or text you type in other apps.</li>
+        <li><strong>No AccessibilityService:</strong> TypeBlind operates strictly as a standard Android Input Method Editor (IME) and never requests Accessibility permissions or reads other app screens.</li>
+        <li><strong>Offline Typing Engine:</strong> The keyboard service itself performs no network calls and never loads or displays ads.</li>
+      </ul>
+
+      <h2>2. Password &amp; Incognito Safe Mode</h2>
+      <p>
+        When you focus a password field, PIN field, or an app field requesting private/incognito input (<code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>), TypeBlind automatically enters Safe Mode:
+      </p>
+      <ul>
+        <li>Clipboard history capture inside the keyboard is paused.</li>
+        <li>Master Key letter counters and cadence tracking are paused.</li>
+      </ul>
+
+      <h2>3. Local Data Stored Only on Your Device</h2>
+      <p>The following preferences and training data stay exclusively on your Android device inside private app storage (Android cloud backup is disabled via <code>android:allowBackup="false"</code>):</p>
+      <ul>
+        <li><strong>Master Key Metrics (Optional):</strong> Anonymous per-letter hit/error counts and keystroke timing averages used only to calculate key fade opacity. No typed words or context are ever saved.</li>
+        <li><strong>Practice Stats:</strong> Level stars, WPM history, streak count, and per-key drill error heatmap inside the companion trainer.</li>
+        <li><strong>Custom Media:</strong> Any keyboard wallpaper photo or custom key-sound audio file you explicitly import via Android's system picker stays stored locally on your device.</li>
+        <li><strong>Optional In-Memory Clipboard Strip:</strong> Strictly off by default; if enabled in Settings, recent non-password clips exist only in temporary RAM and are never written to disk or synced.</li>
+      </ul>
+
+      <h2>4. Internet Access: Google AdMob Ads &amp; App Updates</h2>
+      <p>
+        TypeBlind uses the <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions inside the companion app (strictly never inside the system keyboard service) for two specific purposes:
+      </p>
+      <ul>
+        <li><strong>Google AdMob Ads &amp; Consent (UMP):</strong> The companion app may display anchored banner ads on non-typing browse screens (Levels, Stats, Themes, Settings, About — never while typing or inside the keyboard) as well as voluntary rewarded ads when you choose to watch an ad to unlock a practice level or customize custom key audio. Google Mobile Ads SDK and Google User Messaging Platform (UMP) may process your device's Advertising ID, IP address, coarse diagnostics, and consent choices to deliver and measure ads. You can learn how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and review Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>. Users in eligible regions can update ad consent anytime under <strong>About &rarr; Ad Privacy Choices</strong>.</li>
+        <li><strong>App Version Update Check:</strong> On launch (or when tapping Check for Updates), the companion app fetches a small static <code>version.json</code> file over HTTPS containing the latest and minimum required version codes so outdated builds can be updated safely. No personal data, analytics identifiers, or keystrokes are uploaded during this request.</li>
+      </ul>
+
+      <h2>5. Deleting Your Data</h2>
+      <p>
+        You can reset your Master Key progress or Practice Stats at any time from the Stats screen inside TypeBlind, or remove all local app data completely by uninstalling the app or clearing app storage in Android Settings.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        TypeBlind is a general-audience typing utility and does not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        For privacy questions, support, or data inquiries, contact <strong>Jawad Nawaz Saand</strong> at <a href="mailto:aa7594425@gmail.com">aa7594425@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>&copy; 2026 TypeBlind · Jawad Nawaz Saand (<code>com.jns.typeblind</code>)</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="mailto:aa7594425@gmail.com">aa7594425@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
